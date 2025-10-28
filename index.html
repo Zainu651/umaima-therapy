@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umaima Therapy</title>
+  <style>
+    /* Color Palette */
+    :root {
+      --pink: #f7c6d9;
+      --rose: #f8b4c6;
+      --white: #ffffff;
+      --gray: #555555;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: var(--white);
+      color: var(--gray);
+    }
+
+    header {
+      background-color: var(--pink);
+      color: var(--gray);
+      text-align: center;
+      padding: 2rem 1rem;
+      border-bottom: 3px solid var(--rose);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      background-color: var(--rose);
+      text-align: center;
+      padding: 0.5rem 0;
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--gray);
+    }
+
+    section {
+      padding: 3rem 1rem;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .about {
+      background-color: #fff0f6;
+      border-radius: 10px;
+      padding: 2rem;
+    }
+
+    h2 {
+      color: var(--rose);
+      margin-bottom: 1rem;
+    }
+
+    .therapies {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    .therapy-card {
+      background-color: var(--pink);
+      color: var(--gray);
+      border-radius: 10px;
+      padding: 1.5rem;
+      width: 260px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .therapy-card:hover {
+      transform: scale(1.05);
+    }
+
+    .address {
+      background-color: #ffe5ef;
+      border-radius: 10px;
+      padding: 2rem;
+      margin-top: 2rem;
+    }
+
+    footer {
+      background-color: var(--rose);
+      color: var(--white);
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Umaima Therapy</h1>
+    <p>Healing • Balance • Growth</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#why-us">Why Us</a>
+    <a href="#therapies">Our Therapies</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="about">
+    <h2>About Umaima Therapy</h2>
+    <p>
+      At Umaima Therapy, we believe in nurturing the mind, body, and soul. Our approach combines modern therapeutic techniques with a compassionate and personalized touch, helping you find peace, strength, and clarity.
+    </p>
+  </section>
+
+  <section id="why-us">
+    <h2>Why Choose Us?</h2>
+    <p>
+      🌸 Professional & Certified Therapists<br>
+      🌸 Customized Therapy Plans<br>
+      🌸 Confidential, Safe & Comfortable Environment<br>
+      🌸 Focus on Emotional Healing and Personal Growth
+    </p>
+  </section>
+
+  <section id="therapies">
+    <h2>Our Therapies</h2>
+    <div class="therapies">
+      <div class="therapy-card">
+        <h3>Cognitive Behavioral Therapy</h3>
+        <p>Helps you understand and change negative thought patterns to build a healthier mindset.</p>
+      </div>
+      <div class="therapy-card">
+        <h3>Mindfulness & Relaxation</h3>
+        <p>Learn techniques to reduce stress and anxiety through breathing, meditation, and awareness.</p>
+      </div>
+      <div class="therapy-card">
+        <h3>Couples & Family Therapy</h3>
+        <p>Strengthen communication and build deeper emotional connections within relationships.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="address">
+    <h2>Visit Us</h2>
+    <p><strong>Umaima Therapy Center</strong></p>
+    <p>Plot No. 15, Civic Zone, Bahria Enclave, Islamabad</p>
+    <p>📞 Phone: +92 300 1234567</p>
+    <p>📧 Email: info@umaimatherapy.com</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Umaima Therapy | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
